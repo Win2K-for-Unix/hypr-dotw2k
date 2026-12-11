@@ -1,6 +1,6 @@
 {
   inputs = {
-    nixpkgs.url = "https://flakehub.com/f/NixOS/nixpkgs/*";
+    nixpkgs.url = "github:NixOS/nixpkgs?ref=nixos-26.11";
     hyprnix = {
       url = "github:hyprwm/hyprnix";
       inputs.nixpkgs.follows = "nixpkgs";
